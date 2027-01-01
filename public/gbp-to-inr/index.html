@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f9ff">
+  <meta name="description" content="Convert British Pounds to Indian Rupees with our online currency converter. Check the available GBP to INR exchange rate and calculate amounts quickly.">
+  <meta property="og:title" content="GBP to INR Currency Converter – British Pound to Indian Rupee">
+  <meta property="og:description" content="Convert British Pounds to Indian Rupees with our online currency converter. Check the available GBP to INR exchange rate and calculate amounts quickly.">
+  <title>GBP to INR Currency Converter – British Pound to Indian Rupee | CurrencyConvert</title>
+  <link rel="canonical" href="https://currencyconvert.best/gbp-to-inr/">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#converter" data-tab-link="rates">Exchange Rates</a>
+        <a href="#converter" data-tab-link="converter">Currency Converter</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy"><h1>GBP to INR Currency Converter</h1><p>Convert British Pounds (GBP) to Indian Rupees (INR). Enter an amount to calculate its value using the latest rate available to this website. Exchange rates may differ from bank or transfer-service prices.</p></div>
+        <div class="converter-card" id="converter">
+          <div class="tabs" role="tablist" aria-label="Currency tools">
+            <button class="tab active" id="converterTab" role="tab" aria-selected="true">⇄ <span>Currency Converter</span></button>
+            <button class="tab" id="ratesTab" role="tab" aria-selected="false">▥ <span>Exchange Rates</span></button>
+          </div>
+
+          <section id="converterPanel" class="panel">
+            <div class="conversion-grid">
+              <div class="currency-side">
+                <label for="fromCurrency">From</label>
+                <div class="select-wrap">
+                  <span class="flag" id="fromFlag" aria-hidden="true">🇺🇸</span>
+                  <select id="fromCurrency" aria-label="Source currency"></select>
+                </div>
+                <input class="amount-input" id="amount" type="number" min="0" step="any" inputmode="decimal" value="1" aria-label="Amount to convert">
+              </div>
+
+              <button class="swap-button" id="swapButton" type="button" aria-label="Swap currencies" title="Swap currencies">⇄</button>
+
+              <div class="currency-side">
+                <label for="toCurrency">To</label>
+                <div class="select-wrap">
+                  <span class="flag" id="toFlag" aria-hidden="true">🇮🇳</span>
+                  <select id="toCurrency" aria-label="Target currency"></select>
+                </div>
+                <output class="converted-output" id="convertedAmount" aria-live="polite">Loading…</output>
+              </div>
+            </div>
+
+            <div class="rate-line">
+              <span id="rateText">Loading exchange rate…</span>
+              <span class="updated" id="updatedText"></span>
+              <button class="icon-refresh" id="refreshPair" type="button" aria-label="Refresh exchange rate">⟳</button>
+            </div>
+            <p class="error-message" id="converterError" role="alert" hidden></p>
+            <p class="instant-note">Conversion recalculates automatically as you type or change currencies.</p>
+          </section>
+
+          <section id="ratesPanel" class="panel rates-panel" hidden>
+            <div class="rates-controls">
+              <label>Base currency
+                <select id="baseCurrency"></select>
+              </label>
+              <label>Search currency
+                <input id="currencySearch" type="search" placeholder="Search by code or name">
+              </label>
+              <button class="refresh-button" id="refreshRates" type="button">Refresh rates</button>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Currency</th><th>Code</th><th id="rateColumn">Rate for 1 USD</th></tr></thead>
+                <tbody id="ratesBody"><tr><td colspan="3">Choose a base currency to load rates.</td></tr></tbody>
+              </table>
+            </div>
+            <p class="updated table-date" id="ratesDate"></p>
+            <p class="error-message" id="ratesError" role="alert" hidden></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section popular">
+      <div class="section-heading">
+        <p class="eyebrow">QUICK LOOKUP</p>
+        <h2>Popular currency conversions</h2>
+        <p>Select a currency pair to load it into the converter.</p>
+      </div>
+      <div class="popular-grid" id="popularGrid">
+        <button class="popular-card" data-from="USD" data-to="INR"><span>🇺🇸 USD</span><b>→</b><span>🇮🇳 INR</span><small>Loading rate…</small></button>
+        <button class="popular-card" data-from="EUR" data-to="INR"><span>🇪🇺 EUR</span><b>→</b><span>🇮🇳 INR</span><small>Loading rate…</small></button>
+        <button class="popular-card" data-from="GBP" data-to="INR"><span>🇬🇧 GBP</span><b>→</b><span>🇮🇳 INR</span><small>Loading rate…</small></button>
+        <button class="popular-card" data-from="USD" data-to="EUR"><span>🇺🇸 USD</span><b>→</b><span>🇪🇺 EUR</span><small>Loading rate…</small></button>
+        <button class="popular-card" data-from="USD" data-to="GBP"><span>🇺🇸 USD</span><b>→</b><span>🇬🇧 GBP</span><small>Loading rate…</small></button>
+        <button class="popular-card" data-from="AED" data-to="INR"><span>🇦🇪 AED</span><b>→</b><span>🇮🇳 INR</span><small>Loading rate…</small></button>
+      </div>
+    </section>
+
+    <section class="content-section explain">
+      <div>
+        <p class="eyebrow">THE BASICS</p>
+        <h2>How currency conversion works</h2>
+        <p>An exchange rate tells you how much one currency is worth in another. To convert an amount, multiply it by the exchange rate for the selected currency pair.</p>
+      </div>
+      <div class="explain-cards">
+        <article><h3>What is an exchange rate?</h3><p>It is the price of one currency expressed in another currency.</p></article>
+        <article><h3>Why do rates change?</h3><p>Rates move as markets respond to trade, interest rates, economic data and global events.</p></article>
+        <article><h3>Why can provider rates differ?</h3><p>Banks and payment providers may include spreads, fees or use different pricing sources.</p></article>
+      </div>
+    </section>
+
+
+
+    <section class="content-section seo-content" id="currency-guides">
+      <div class="section-heading"><p class="eyebrow">CURRENCY CONVERSION GUIDE</p><h2>GBP to INR Currency Converter</h2><p>Convert British Pounds (GBP) to Indian Rupees (INR). Enter an amount to calculate its value using the latest rate available to this website. Exchange rates may differ from bank or transfer-service prices.</p></div>
+      <div class="pair-links">
+        <a href="/usd-to-inr/">USD to INR – US Dollar to Indian Rupee</a>
+        <a href="/inr-to-usd/">INR to USD – Indian Rupee to US Dollar</a>
+        <a href="/eur-to-usd/">EUR to USD – Euro to US Dollar</a>
+        <a href="/gbp-to-inr/">GBP to INR – British Pound to Indian Rupee</a>
+        <a href="/usd-to-gbp/">USD to GBP – US Dollar to British Pound</a>
+        <a href="/aed-to-inr/">AED to INR – UAE Dirham to Indian Rupee</a>
+      </div>
+      <p class="seo-note">Exchange rates can change and may differ from the final rate offered by a bank, card issuer or money-transfer provider. Check the displayed rate date before relying on a conversion.</p>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <p class="eyebrow">ABOUT EXCHANGE RATES</p>
+      <h2>Understand currency movements</h2>
+      <p>Currency exchange rates express the value of one currency relative to another. They can fluctuate as economic conditions, monetary policy, international trade and market demand change. The rates shown here are reference rates and may differ from the rate offered by a bank, card network or money-transfer service.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#converter" data-tab-link="converter">Currency Converter</a>
+      <a href="#converter" data-tab-link="rates">Exchange Rates</a>
+      <a href="#about">About</a>
+      <a href="#currency-guides">Currency Guides</a>
+    </div>
+    <p>Exchange rates are for informational purposes and are not a guarantee of a transaction rate.</p>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
